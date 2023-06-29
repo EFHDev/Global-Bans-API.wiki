@@ -60,7 +60,7 @@ Here are a few examples to get you started with using the Global Bans API:
 
 - [Retrieve a player's file.](examples/api-player-history.md)
 - [Retrieve detailed information about a global ban](examples/retrieve-ban-details.md)
-- [Create a new global ban](examples/api-issue-ban.md)
+- [Create a new global ban](examples/api-issue-ban.md)  --Only Available to those with explicit access.
 
 Please refer to the examples for step-by-step instructions on using the API and sample code snippets in various programming languages.
 
