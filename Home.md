@@ -23,7 +23,7 @@ The Global Bans API allows you to retrieve information about global bans from va
 To access the Global Bans API, you need to include an API token in the `Authorization` header of your requests. The API token should be obtained from the Global Bans platform. Please refer to the authentication section in the API documentation for details on how to authenticate and obtain an API token.
 ## Security
 
-Global Bans retains logs of every request, and what API key it was made with. Misuse WILL lead to termination. This includes but isnt limited to unfair usage, unfair banning, Scraping the database, and more. Please check our API's terms of use. 
+Global Bans retains logs of every request, and what API key it was made with. Misuse WILL lead to termination. This includes but isnt limited to unfair usage, unfair banning, Scraping the database, and more. Please check our [API's terms of use. ](https://github.com/EFHDev/Global-Bans-API/wiki/API-Terms-of-Use.)
 
 ## Endpoints
 
