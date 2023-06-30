@@ -141,18 +141,4 @@ Response: " + response.toString());
 
 </details>
 
-## Error Responses
-
-In case of an error, the API will respond with an appropriate HTTP status code and a corresponding error message in the response body.
-
-- `400 Bad Request`: The specified Minecraft account doesn't exist.
-
-- `403 Forbidden`: The admin attempting to add the ban does not have sufficient permission.
-
-- `404 Not Found`: The user to ban was not found.
-
-- `500 Internal Server Error`: An error occurred while adding the ban.
-
-Please handle these error responses accordingly in your application.
-
 ---
