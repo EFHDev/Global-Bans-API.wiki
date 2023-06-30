@@ -58,9 +58,10 @@ For detailed information on error responses and their meanings, please refer to 
 
 Here are a few examples to get you started with using the Global Bans API:
 
-- [Retrieve a player's file.](examples/api-player-history.md)
-- [Retrieve detailed information about a global ban](examples/retrieve-ban-details.md)
-- [Create a new global ban](examples/api-issue-ban.md)  --Only Available to those with explicit access.
+- [Retrieve a player's file.](https://github.com/EFHDev/Global-Bans-API/wiki/api-user-history)
+- [Get a players current global ban status](https://github.com/EFHDev/Global-Bans-API/wiki/api-user-check)
+- [Create a new global ban](https://github.com/EFHDev/Global-Bans-API/wiki/API-user-addBan)  --Only Available to those with explicit access.
+- [Add a note to a user](https://github.com/EFHDev/Global-Bans-API/wiki/api-user-addNote)
 
 Please refer to the examples for step-by-step instructions on using the API and sample code snippets in various programming languages.
 
