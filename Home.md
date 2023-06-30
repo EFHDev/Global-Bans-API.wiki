@@ -63,7 +63,7 @@ Here are a few examples to get you started with using the Global Bans API:
 - [Create a new global ban](https://github.com/EFHDev/Global-Bans-API/wiki/API-user-addBan)  --Only Available to those with explicit access.
 - [Add a note to a user](https://github.com/EFHDev/Global-Bans-API/wiki/api-user-addNote)
 
-Please refer to the examples for step-by-step instructions on using the API and sample code snippets in various programming languages.
+Please refer to the examples for sample code, and info on these endpoints, with examples in both JS and Java (Java ones could be rough)
 
 ## Conclusion
 
