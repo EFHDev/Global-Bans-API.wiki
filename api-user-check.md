@@ -1,5 +1,4 @@
-
-## Check User 
+## Check User
 
 The Check User Route allows you to check if a user is banned or not based on their username.
 
@@ -8,7 +7,7 @@ The Check User Route allows you to check if a user is banned or not based on the
 ```
 GET /api/user/check?player={player}
 ```
-Please note, this route has no authentication. 
+Please note, this route has no authentication.
 
 ### Parameters
 
@@ -34,34 +33,10 @@ The API responds with the following JSON object:
 
 ### Example
 
-#### Request
+<details>
+<summary><strong>Example (JavaScript using Axios)</strong></summary>
 
-```
-GET http://50.29.181.70:25565/api/user/check?player=KestrelTrap
-```
-
-#### Response
-
-```json
-{
-  "status": true,
-  "reason": "Inappropriate behavior",
-  "expires": "2023-07-15"
-}
-```
-
-### Error Responses
-
-- `404 Not Found`: If the user is not found or is not banned.
-- `500 Internal Server Error`: If an error occurs on the server.
-
-## Usage
-
-To use the Check User API, make an HTTP GET request to the endpoint with the `player` parameter set to the desired username. The API will respond with the ban status, reason, and expiration date (if applicable) for the specified player.
-
-Here's an example using axios:
-
-```js
+```javascript
 const axios = require('axios');
 
 const getPlayerBanStatus = async (player) => {
@@ -73,7 +48,60 @@ const getPlayerBanStatus = async (player) => {
   }
 };
 
-if (getPlayerBanStatus('johndoe');) {
-console.log("User is banned")
-//Do something with this logic
+if (getPlayerBanStatus('johndoe')) {
+  console.log('User is banned');
+  // Do something with this logic
 }
+```
+
+</details>
+
+<details>
+<summary><strong>Example (Java using HttpURLConnection)</strong></summary>
+
+```java
+import java.io.BufferedReader;
+import java.io.IOException;
+import java.io.InputStreamReader;
+import java.net.HttpURLConnection;
+import java.net.URL;
+
+public class CheckUserExample {
+    public static void main(String[] args) {
+        String apiUrl = "http://50.29.181.70:25565/api/user/check?player=johndoe";
+
+        try {
+            URL url = new URL(apiUrl);
+            HttpURLConnection connection = (HttpURLConnection) url.openConnection();
+            connection.setRequestMethod("GET");
+
+            int responseCode = connection.getResponseCode();
+            System.out.println("Response Code: " + responseCode);
+
+            BufferedReader in = new BufferedReader(new InputStreamReader(connection.getInputStream()));
+            String inputLine;
+            StringBuilder response = new StringBuilder();
+
+            while ((inputLine = in.readLine()) != null) {
+                response.append(inputLine);
+            }
+            in.close();
+
+            System.out.println("Response: " + response.toString());
+        } catch (IOException e) {
+            e.printStackTrace();
+            System.out.println("An error occurred: " + e.getMessage());
+        }
+    }
+}
+```
+
+</details>
+
+### Error Responses
+
+- `404 Not Found`: If the user is not found or is not banned.
+- `500 Internal Server Error`: If an error occurs on the server.
+
+### Notes
+* This ``ENDPOINT`` does not require auth and is available to everyone! 
