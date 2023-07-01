@@ -27,13 +27,9 @@ Global Bans retains logs of every request, and what API key it was made with. Mi
 
 ## Endpoints
 
-The Global Bans API provides the following endpoints:
+Check the Sidebar for the current ``ENDPOINTS`` we serve.:
+
 GlobalBans only uses ``POST`` and ``GET`` methods, as of 6/29/2023. 
-
-``* = Require Auth*``
-
-1. `GET /api/user/check`?user` - Check the current status of a player. 
-2. `GET /api/user/history/`?player``?type` - Retrieve detailed information about a specific global ban. \*
 
 For more details on each endpoint, including request and response formats, please refer to the API documentation.
 
